@@ -5,4 +5,5 @@ int main(){
    scanf("%d", &side);
    printf("Area of square : %d", side * side);
     return 0;
+
 }
