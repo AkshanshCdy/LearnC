@@ -5,6 +5,7 @@ int main(){
         if(fptr ==NULL) {
             printf("File doesn't exist\n");
         } else {
+            
             fclose(fptr);
         }
         fclose(fptr);

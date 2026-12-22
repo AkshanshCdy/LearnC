@@ -7,4 +7,5 @@ if (x == 1){
     printf("x is not equal to 1.");
 }
  return 0;
+ 
 }
